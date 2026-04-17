@@ -1,0 +1,24 @@
+[
+  {
+    "username": "shanzong1",
+    "password": "tt4321",
+    "role": "editor",
+    "name": "地产长山",
+    "id": 4,
+    "createdAt": "2026-04-13T03:11:50.512Z"
+  },
+  {
+    "username": "boss1",
+    "password": "t123456",
+    "role": "editor",
+    "name": "孙总",
+    "id": 3,
+    "createdAt": "2026-04-09T16:52:39.313Z"
+  },
+  {
+    "id": 1,
+    "username": "admin",
+    "password": "pp2515128",
+    "role": "admin"
+  }
+]

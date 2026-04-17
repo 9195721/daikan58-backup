@@ -1,0 +1,28 @@
+# dependencies (web)
+web/node_modules/
+web/package-lock.json
+
+# build outputs
+**/dist/
+**/build/
+**/.vercel/
+**/*.log
+
+# env / secrets
+**/.env
+**/.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Sensitive COS config keys
+**/*secret*
+**/*.pem
+**/*.key
+cos*
+*credential*

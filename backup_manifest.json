@@ -1,0 +1,27 @@
+{
+  "backupTime": "2026-04-13T16:59:04.243Z",
+  "backupTimeLocal": "2026/4/14 00:59:04",
+  "contents": {
+    "data_cos": [
+      "properties.json",
+      "owners.json",
+      "buyers.json",
+      "users.json"
+    ],
+    "source_code": "所有源码文件（21个，排除node_modules和.git）"
+  },
+  "cosStats": {
+    "properties.json": {
+      "count": 107
+    },
+    "owners.json": {
+      "count": 5
+    },
+    "buyers.json": {
+      "count": 1
+    },
+    "users.json": {
+      "count": 3
+    }
+  }
+}

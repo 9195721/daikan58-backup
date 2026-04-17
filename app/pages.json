@@ -1,0 +1,36 @@
+{
+  "pages": [
+    {
+      "path": "pages/web/web",
+      "style": {
+        "navigationBarTitleText": "吉林房产网",
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": true,
+        "backgroundTextStyle": "dark"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "吉林房产网",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8",
+    "app-plus": {
+      "titleNView": {
+        "buttons": []
+      }
+    }
+  },
+  "tabBar": {
+    "color": "#666666",
+    "selectedColor": "#2563eb",
+    "borderStyle": "black",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/web/web",
+        "text": "首页"
+      }
+    ]
+  }
+}
